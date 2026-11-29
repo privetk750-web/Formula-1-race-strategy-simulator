@@ -14,3 +14,4 @@ A Python-based race strategy optimizer and Monte Carlo simulator modeling Formul
 ## 📊 Sample Insights (Monza 53-Lap Race Model)
 - `SOFT (23) → MEDIUM (30)` achieved the fastest mean race time (`4340.03s`), with best-case Safety Car timing dropping total time to `4328.06s`.
 - `2-Stop (SOFT → MEDIUM → SOFT)` outperformed conservative `1-Stop (MEDIUM → HARD)` by avoiding non-linear tyre cliff penalties and doubling Safety Car pit-window opportunities.
+![F1 Strategy Dashboard](f1_strategy_dashboard.png)
